@@ -18,6 +18,7 @@ Custom domain via `CNAME`. HTTPS is enforced. There is nothing to install.
 | `releases/digitalgods-cypher/` | DIGITALGODS CYPHER single page, feat. MTeTu, lylyth, Jessil, Naeyiwu |
 | `releases/houseflip/` | Houseflip single page |
 | `releases/olympia-remix/` | Olympia (Remix) single page, feat. FEBO |
+| `releases/bad-dreams/` | Bad Dreams, joint single with Kairox |
 | `nyaverse/` | redirect to `releases/nyaverse/`, kept because the album's old address is all over the web |
 | `digitalgodsshow/` | DIGITALGODS SHOW (10.10.2026): recap, running order, Nya's setlist; holds the show's `MusicEvent` (`/#digitalgods-show`) |
 | `tickets/` | redirect to the homepage; it was the short link printed on the show flyer, so keep it |

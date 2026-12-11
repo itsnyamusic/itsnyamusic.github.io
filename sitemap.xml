@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://itsnyamusic.com/releases/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -50,6 +50,15 @@
     <lastmod>2026-10-30</lastmod>
     <image:image>
       <image:loc>https://itsnyamusic.com/assets/digitalgods-cypher-cover-1200.jpg</image:loc>
+    </image:image>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://itsnyamusic.com/releases/bad-dreams/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://itsnyamusic.com/assets/bad-dreams-cover-1200.jpg</image:loc>
     </image:image>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
