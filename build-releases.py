@@ -295,21 +295,43 @@ def contrast(rgb, bg=PAGE_BG):
     return (hi + 0.05) / (lo + 0.05)
 
 
+# Below this share of vivid pixels a cover has no colour of its own, only JPEG
+# noise. Real ones start around 5%, a black and white one stays near 0.1%.
+VIVID_SHARE = 0.004
+
+
+def quiet_accent(pixels):
+    """The accent of a cover without vivid colour. A tinted one (sepia, faded,
+    washed out) keeps its tint, soft instead of neon. A black and white one
+    gets its own white: the tone of its brightest parts."""
+    lit = sorted(pixels, key=sum)[-max(1, len(pixels) // 4):]
+    r, g, b = (sum(c[i] for c in lit) / len(lit) / 255 for i in range(3))
+    h, s, _ = colorsys.rgb_to_hsv(r, g, b)
+    if s >= 0.06:
+        s = min(max(s * 1.5, 0.25), 0.6)
+        return tuple(round(c * 255) for c in colorsys.hsv_to_rgb(h, s, 1.0))
+    white = max(round(255 * (r + g + b) / 3), 235)
+    return (white, white, white)
+
+
 def cover_accent(cover):
     """The cover's most vivid colour, pushed to neon and kept readable on the
     near-black page: the hue that carries the most saturated, bright pixels,
-    averaged, then raised to full brightness at contrast 6:1 or better."""
+    averaged, then raised to full brightness at contrast 6:1 or better.
+    A cover without real colour gets quiet_accent() instead. There is no
+    default colour: whatever the cover is, the accent comes from it."""
     im = Image.open(cover).convert("RGB").resize((96, 96))
     bins = [0.0] * 36
     pixels = []
-    for r, g, b in im.getdata():
+    everything = list(im.getdata())
+    for r, g, b in everything:
         h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
         if s >= 0.35 and v >= 0.35:
             k = int(h * 36) % 36
             bins[k] += s * v
             pixels.append((k, s * v, (r, g, b)))
-    if not pixels:
-        return (0xb9, 0x67, 0xff)
+    if len(pixels) < VIVID_SHARE * len(everything):
+        return quiet_accent(everything)
     best = max(range(36), key=lambda k: bins[k] + 0.5 * (bins[(k - 1) % 36] + bins[(k + 1) % 36]))
     near = {(best - 1) % 36, best, (best + 1) % 36}
     chosen = [(w, c) for k, w, c in pixels if k in near]

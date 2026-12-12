@@ -172,6 +172,9 @@ the black background) and writes it into the page: between the
 `/* ACCENT:START */` and `/* ACCENT:END */` comments at the top of its
 `<style>`, as `--accent` and `--accent-rgb`, and into its `theme-color` meta.
 The page's CSS only ever uses `var(--accent)` and `rgba(var(--accent-rgb), a)`.
+A cover without vivid colour still decides: a sepia or faded one gives its soft
+tint, a black and white one (Bad Dreams) gives its own white. There is no
+default colour to fall back to.
 To make a new release page, copy an existing one: the block comes with it,
 and the build fills in the new colour. The build stops if a page has no
 block or still has the old purple (`#b967ff`) hard-coded, so a page cannot
