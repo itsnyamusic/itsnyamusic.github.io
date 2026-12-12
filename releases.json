@@ -117,6 +117,8 @@
       "tracks": 1,
       "spotify": "https://open.spotify.com/album/6HTM7ljT3gI7jTuSktH8ZH",
       "page": "https://itsnyamusic.com/releases/olympia-remix/",
+      "isrc": "QT66A2614334",
+      "upc": "859747237268",
       "features": [
         {"track": 1, "title": "Olympia (Remix)", "artists": ["FEBO"]}
       ],
@@ -130,6 +132,8 @@
       "with": ["Kairox"],
       "spotify": "https://open.spotify.com/album/0BfND6QHwzQs0Pn9c1Hlha",
       "page": "https://itsnyamusic.com/releases/bad-dreams/",
+      "isrc": "SE6XW2637447",
+      "upc": "7333595127399",
       "credits": [
         {"track": 1, "title": "Bad Dreams", "role": "mixing engineer", "names": ["Cali808"]}
       ],
