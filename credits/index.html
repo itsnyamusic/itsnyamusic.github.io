@@ -391,7 +391,10 @@
             transition: padding-left 0.15s, border-color 0.2s;
         }
 
-        .credit-role, .credit-title { grid-column: 2; }
+        /* Title first in the HTML, the line above it second; the grid puts them
+           back in the order you see. See the README before changing it. */
+        .credit-title { grid-column: 2; grid-row: 2; }
+        .credit-role { grid-column: 2; grid-row: 1; }
 
         .credit-cover {
             grid-column: 1;
@@ -479,137 +482,137 @@
     <div class="credits">
         <a class="credit" data-date="2026-12-11" href="https://open.spotify.com/track/09vwsgl9AzzNiYcHVPwI5K" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/cxkey-bis-ich-dich-vergess-with-nighty.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">cxkey - “Bis ich dich Vergess” (with Nighty)</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature &amp; co-mix - 2026</span>
             </div>
-            <div class="credit-title">cxkey - “Bis ich dich Vergess” (with Nighty)</div>
         </a>
 
         <a class="credit" data-date="2026-10-30" href="https://open.spotify.com/track/47LYDWsSKjo123hqL9ZjfK" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/cxkey-cyberrap-hyperpop.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">cxkey - “cyberrap+hyperpop”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Main artist &amp; co-mix - 2026</span>
             </div>
-            <div class="credit-title">cxkey - “cyberrap+hyperpop”</div>
         </a>
 
         <a class="credit" data-date="2026-10-16" href="https://open.spotify.com/track/21SpXXtEnVLELd5UJlvK4P" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/brainfio689-angel.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">BRAINFIO689 - “Angel”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2026</span>
             </div>
-            <div class="credit-title">BRAINFIO689 - “Angel”</div>
         </a>
 
         <a class="credit" data-date="2026-10-02" href="https://open.spotify.com/album/6a4Moc4Vdnywdo3Mehlztn" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/naeyiwu-alle-wa-ich-will.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Naeyiwu - “ALLE$ WA$ ICH WILL”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2026</span>
             </div>
-            <div class="credit-title">Naeyiwu - “ALLE$ WA$ ICH WILL”</div>
         </a>
 
         <a class="credit" data-date="2026-09-18" href="https://open.spotify.com/track/2LXAMWYIe27OtCVjKdlqQC" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/cxkey-selbstverliebt.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">cxkey - “Selbstverliebt”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2026</span>
             </div>
-            <div class="credit-title">cxkey - “Selbstverliebt”</div>
         </a>
 
         <a class="credit" data-date="2026-08-14" href="https://open.spotify.com/album/0Jo6pa1ETfk4vTzmHYdTiU" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/cxkey-tauch-nicht-auf.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">cxkey - “TAUCH NICHT AUF”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2026</span>
             </div>
-            <div class="credit-title">cxkey - “TAUCH NICHT AUF”</div>
         </a>
 
         <a class="credit" data-date="2026-08-11" href="https://open.spotify.com/track/17LrCr0Ftutz5Sb1NcDXPO" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/youngkiwi-burolicht-with-naeyiwu.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">YoungKiwi - “Bürolicht” (with Naeyiwu)</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature &amp; mix - 2026</span>
             </div>
-            <div class="credit-title">YoungKiwi - “Bürolicht” (with Naeyiwu)</div>
         </a>
 
         <a class="credit" data-date="2026" href="https://open.spotify.com/track/4bWwd4RkDRGHyk8LHRCRDa" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/youngkiwi-kiba.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">YoungKiwi - “Kiba”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Mix - 2026</span>
             </div>
-            <div class="credit-title">YoungKiwi - “Kiba”</div>
         </a>
 
         <a class="credit" data-date="2024-06-27" href="https://open.spotify.com/album/4ct24QVQP3pLZMq93mj0sV" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/mhhh7887-gefuhle-in-den-schrank.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Mhhh7887 - “Gefühle in den Schrank”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2024</span>
             </div>
-            <div class="credit-title">Mhhh7887 - “Gefühle in den Schrank”</div>
         </a>
 
         <a class="credit" data-date="2024-06-13" href="https://open.spotify.com/track/2RbY5gda5gJVcFi4rN7e8z" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/naeyiwu-klimakleber-aufm-mond.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Naeyiwu - “KLIMAKLEBER AUFM MOND”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2024</span>
             </div>
-            <div class="credit-title">Naeyiwu - “KLIMAKLEBER AUFM MOND”</div>
         </a>
 
         <a class="credit" data-date="2024" href="https://music.youtube.com/watch?v=KgK4AWxgT1A" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/kay-trueluv-off-the-net.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Kay Trueluv - “off the net”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #ff0033;"></div>
                 <span>Feature - 2024</span>
             </div>
-            <div class="credit-title">Kay Trueluv - “off the net”</div>
         </a>
 
         <a class="credit" data-date="2023-11-17" href="https://soundcloud.com/basedvisionswag/aber-no" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/basedvi-ion-aber-no.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">BASEDVI$ION - “ABER NO”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #ff5500;"></div>
                 <span>Feature - 2023</span>
             </div>
-            <div class="credit-title">BASEDVI$ION - “ABER NO”</div>
         </a>
 
         <a class="credit" data-date="2023-03-17" href="https://open.spotify.com/album/3DfyL97NqMBFtlRsHu9eBy" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/naeyiwu-toxicbitch.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Naeyiwu - “TOXICBITCH”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #1ed760;"></div>
                 <span>Feature - 2023</span>
             </div>
-            <div class="credit-title">Naeyiwu - “TOXICBITCH”</div>
         </a>
 
         <a class="credit" data-date="2021-12-24" href="https://soundcloud.com/naeyiwu/08-down-ft-nya" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/naeyiwu-down.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Naeyiwu - “Down”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #ff5500;"></div>
                 <span>Feature - 2021</span>
             </div>
-            <div class="credit-title">Naeyiwu - “Down”</div>
         </a>
 
         <a class="credit" data-date="2021-03-27" href="https://www.youtube.com/watch?v=SLgEjWJMna0" target="_blank" rel="noopener">
             <img class="credit-cover" src="https://itsnyamusic.com/assets/credit-covers/hookie-fire.jpg" width="56" height="56" alt="" loading="lazy">
+            <div class="credit-title">Hookie - “Fire”</div>
             <div class="credit-role">
                 <div class="credit-dot" style="background: #ff0033;"></div>
                 <span>Feature - 2021</span>
             </div>
-            <div class="credit-title">Hookie - “Fire”</div>
         </a>
     </div>
 

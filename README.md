@@ -72,6 +72,12 @@ the rows take in turn. Titles print twice, and a row's title jumps and
 splits on hover. All of it is the page's accent, so a new release page gets
 it in its own colour without any work.
 
+**Rows on /releases/ and /credits/ put the title first in the HTML.** On screen
+the type and date sit above the title, but that order comes from the grid, not
+the markup. Search engines and AI answers read the page as plain text, and with
+the details first, the next row's details landed right behind the previous
+title. Google's AI kept assigning one release's details to the release above it.
+
 **The site scales itself up on a big screen.** Every size is in rem, and
 `site.css` sets the root size from the window: 100% up to 1280px wide,
 growing to 150% on a 2560x1440 screen. So write sizes in rem, never px, or

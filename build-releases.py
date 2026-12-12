@@ -360,11 +360,11 @@ def build_html(releases, pages):
         cover = f'\n            <img class="release-cover" src="{thumb}" width="56" height="56" alt="" loading="lazy">'
         out.append(
             f'''        <a href="{html.escape(href, quote=True)}" class="release"{target}>{cover}
+            <div class="release-title">{html.escape(r["title"])}</div>
             <div class="release-meta">
                 <div class="release-dot" style="background: {dot};"></div>
                 <span{meta_style}>{html.escape(build_meta(r))}</span>
             </div>
-            <div class="release-title">{html.escape(r["title"])}</div>
         </a>'''
         )
     return "\n\n".join(out)
