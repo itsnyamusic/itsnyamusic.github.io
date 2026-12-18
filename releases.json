@@ -33,11 +33,13 @@
     "yxucansleep": "https://open.spotify.com/artist/2UtcoH0GAwCgLy7aEeqFQB",
     "Exces Grace": "https://open.spotify.com/artist/3uL5yFUXeXZMxZKtv7fxFH",
     "Shvde": "https://open.spotify.com/artist/33d5JZotpJdmT5wFBNjchV",
-    "Cali808": "https://open.spotify.com/artist/6d8EcfaFCXdeBY2jjTmUuQ"
+    "Cali808": "https://open.spotify.com/artist/6d8EcfaFCXdeBY2jjTmUuQ",
+    "Fewtile": "https://open.spotify.com/artist/7zxuNqT7gxG89TphpONzPz"
   },
   "_artist_links": "Optional further profiles for an artist listed under artists: Wikidata item, MusicBrainz artist, Genius artist. Emitted in sameAs after the Spotify profile",
   "artist_links": {
     "Angel Paiyn": ["https://genius.com/artists/Angel-paiyn"],
+    "Fewtile": ["https://musicbrainz.org/artist/d6fee035-4b18-4697-b0e3-519e40f4d414"],
     "Shvde": [
       "https://www.wikidata.org/wiki/Q141971596",
       "https://musicbrainz.org/artist/d23a46ff-d2e1-431d-a969-f196494f8bf5",
@@ -45,7 +47,7 @@
     ]
   },
   "releases": [
-    {"title": "B!TCH", "type": "Single", "date": "2026-12-18", "tracks": 1, "with": ["Angel Paiyn"], "spotify": "https://open.spotify.com/album/6IwJQjkNj1rC5MCW2Rth2q", "youtube": "https://www.youtube.com/watch?v=Hw28G2HxWUk", "page": "https://itsnyamusic.com/releases/bitch/", "isrc": "SE66N2678423", "upc": "7333614167566", "credits": [{"track": 1, "title": "B!TCH", "role": "mixing engineer", "names": ["Angel Paiyn"]}, {"track": 1, "title": "B!TCH", "role": "mastering engineer", "names": ["Angel Paiyn"]}], "_note": "Joint single, Angel Paiyn and Nya both main artists (Spotify credits Angel Paiyn, Nya; Nya 2026-12-18: I am a main artist). Out 2026-12-18, 1:54 on Spotify, German. Spotify credits: composers and lyricists Angel Paiyn and Nya, mixing and mastering Angel Paiyn, source Phantoms; no producer listed anywhere, so none given. Visualizer Hw28G2HxWUk on The Overflow channel. Genius song 14839763. ISRC SE66N2678423 and UPC 7333614167566 from Deezer (label phantoms, explicit), Apple album 6836361728 (114.466 s), Tidal album 580238981, YouTube Topic clXY2ayhU7g."},
+    {"title": "B!TCH", "type": "Single", "date": "2026-12-18", "tracks": 1, "with": ["Angel Paiyn"], "spotify": "https://open.spotify.com/album/6IwJQjkNj1rC5MCW2Rth2q", "youtube": "https://www.youtube.com/watch?v=Hw28G2HxWUk", "page": "https://itsnyamusic.com/releases/bitch/", "isrc": "SE66N2678423", "upc": "7333614167566", "credits": [{"track": 1, "title": "B!TCH", "role": "producer", "names": ["Fewtile"]}, {"track": 1, "title": "B!TCH", "role": "mixing engineer", "names": ["Angel Paiyn"]}, {"track": 1, "title": "B!TCH", "role": "mastering engineer", "names": ["Angel Paiyn"]}], "_note": "Joint single, Angel Paiyn and Nya both main artists (Spotify credits Angel Paiyn, Nya; Nya 2026-12-18: I am a main artist). Out 2026-12-18, 1:54 on Spotify, German. Spotify credits: composers and lyricists Angel Paiyn and Nya, mixing and mastering Angel Paiyn, source Phantoms; no producer on Spotify. Producer Fewtile from Nya (beat by fewtile, 2026-11-22; prod tag audible at the start, 2026-12-18). Visualizer Hw28G2HxWUk on The Overflow channel. Genius song 14839763. ISRC SE66N2678423 and UPC 7333614167566 from Deezer (label phantoms, explicit), Apple album 6836361728 (114.466 s), Tidal album 580238981, YouTube Topic clXY2ayhU7g."},
     {
       "title": "Cyber-Rap",
       "type": "Single",
