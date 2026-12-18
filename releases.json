@@ -39,7 +39,7 @@
   "_artist_links": "Optional further profiles for an artist listed under artists: Wikidata item, MusicBrainz artist, Genius artist. Emitted in sameAs after the Spotify profile",
   "artist_links": {
     "Angel Paiyn": ["https://genius.com/artists/Angel-paiyn"],
-    "Fewtile": ["https://musicbrainz.org/artist/d6fee035-4b18-4697-b0e3-519e40f4d414"],
+    "Fewtile": ["https://musicbrainz.org/artist/d6fee035-4b18-4697-b0e3-519e40f4d414", "https://genius.com/artists/Fewtile"],
     "Shvde": [
       "https://www.wikidata.org/wiki/Q141971596",
       "https://musicbrainz.org/artist/d23a46ff-d2e1-431d-a969-f196494f8bf5",
